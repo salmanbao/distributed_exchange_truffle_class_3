@@ -4,8 +4,8 @@
   "description": "Frontend example using truffle v3",
   "scripts": {
     "lint": "eslint ./",
-    "build": "webpack",
-    "dev": "webpack-dev-server"
+    "build": "node init && webpack",
+    "dev": "node init && webpack-dev-server"
   },
   "author": "Douglas von Kohorn",
   "license": "MIT",
